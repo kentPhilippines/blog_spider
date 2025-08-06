@@ -1,0 +1,5 @@
+name,domain,username,password,login_interface,delete_interface,enabled
+小头测试网站,http://www.xiaotou.icu,administrator,pax2017htgl,/@admin/efe.php?_s=/public/login.html,/@admin/efe.php?_s=/huancun/delall.html,1
+WMS Vision网站,http://www.wmsvision.com,administrator,pax2017htgl,/@admin/efe.php?_s=/public/login.html,/@admin/efe.php?_s=/huancun/delall.html,1
+测试网站3,http://www.test3.com,admin,password123,/admin/login,/admin/cache/clear,0
+测试网站4,http://www.test4.com,,,,,1 

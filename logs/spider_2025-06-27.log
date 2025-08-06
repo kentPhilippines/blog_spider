@@ -1,0 +1,192 @@
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🚀 开始执行任务
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🏷️ 域名: 小偷测试网站
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🚀 开始登录流程
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🌐 域名: 小偷测试网站
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 👤 用户名: administrator
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 📄 获取登录页面: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 📄 响应长度: 5395 字节
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-43-26.html
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🔍 开始解析登录页面
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🔍 解析登录表单字段:
+[2025-06-27 01:43:26] [INFO] [小偷测试网站]   - username [text]: administrator
+[2025-06-27 01:43:26] [INFO] [小偷测试网站]   - password []: 
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] ✏️ 设置用户名字段 username: administrator
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] ✏️ 设置密码字段 password
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 📤 提交登录表单到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:43:26] [INFO] [小偷测试网站] 📤 POST数据: {"username":"administrator","password":"pax2017htgl"}
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📄 响应长度: 1135 字节
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📁 登录响应已保存到: login_response_2025-06-27_01-43-27.html
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 🔍 分析登录结果...
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📊 响应内容长度: 1135 字节
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 💡 根据内容长度判断：可能登录成功
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] ✅ 登录成功！
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 🗑️ 开始执行删除缓存操作
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 🌐 删除接口: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📄 响应长度: 2158 字节
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 📁 删除缓存响应已保存到: delete_cache_response_2025-06-27_01-43-27.html
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] ✅ 删除缓存操作成功！
+[2025-06-27 01:43:27] [INFO] [小偷测试网站] 🎉 任务执行完成！
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 🚀 开始执行任务
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 🏷️ 域名: WMS Vision网站
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 🚀 开始登录流程
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 🌐 域名: WMS Vision网站
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 👤 用户名: administrator
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 📄 获取登录页面: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:43:27] [INFO] [WMS Vision网站] 🌐 准备发送HTTP请求到: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:43:28] [INFO] [WMS Vision网站] 📨 HTTP状态码: 404
+[2025-06-27 01:43:28] [INFO] [WMS Vision网站] 📄 响应长度: 25 字节
+[2025-06-27 01:43:28] [INFO] [WMS Vision网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-43-28.html
+[2025-06-27 01:43:28] [INFO] [WMS Vision网站] 🔍 开始解析登录页面
+[2025-06-27 01:43:28] [ERROR] [WMS Vision网站] ❌ 未找到登录表单
+[2025-06-27 01:43:28] [ERROR] [WMS Vision网站] ❌ 解析登录表单失败
+[2025-06-27 01:43:28] [ERROR] [WMS Vision网站] ❌ 登录失败，跳过后续操作
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🚀 开始执行任务
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🏷️ 域名: 小偷测试网站
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🚀 开始登录流程
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🌐 域名: 小偷测试网站
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 👤 用户名: administrator
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 📄 获取登录页面: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 📄 响应长度: 5395 字节
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-44-03.html
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🔍 开始解析登录页面
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🔍 解析登录表单字段:
+[2025-06-27 01:44:03] [INFO] [小偷测试网站]   - username [text]: administrator
+[2025-06-27 01:44:03] [INFO] [小偷测试网站]   - password []: 
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] ✏️ 设置用户名字段 username: administrator
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] ✏️ 设置密码字段 password
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 📤 提交登录表单到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:03] [INFO] [小偷测试网站] 📤 POST数据: {"username":"administrator","password":"pax2017htgl"}
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📄 响应长度: 1135 字节
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📁 登录响应已保存到: login_response_2025-06-27_01-44-04.html
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 🔍 分析登录结果...
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📊 响应内容长度: 1135 字节
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 💡 根据内容长度判断：可能登录成功
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] ✅ 登录成功！
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 🗑️ 开始执行删除缓存操作
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 🌐 删除接口: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📄 响应长度: 2158 字节
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 📁 删除缓存响应已保存到: delete_cache_response_2025-06-27_01-44-04.html
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] ✅ 删除缓存操作成功！
+[2025-06-27 01:44:04] [INFO] [小偷测试网站] 🎉 任务执行完成！
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 🚀 开始执行任务
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 🏷️ 域名: WMS Vision网站
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 🚀 开始登录流程
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 🌐 域名: WMS Vision网站
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 👤 用户名: administrator
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 📄 获取登录页面: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:04] [INFO] [WMS Vision网站] 🌐 准备发送HTTP请求到: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:05] [INFO] [WMS Vision网站] 📨 HTTP状态码: 404
+[2025-06-27 01:44:05] [INFO] [WMS Vision网站] 📄 响应长度: 25 字节
+[2025-06-27 01:44:05] [INFO] [WMS Vision网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-44-05.html
+[2025-06-27 01:44:05] [INFO] [WMS Vision网站] 🔍 开始解析登录页面
+[2025-06-27 01:44:05] [ERROR] [WMS Vision网站] ❌ 未找到登录表单
+[2025-06-27 01:44:05] [ERROR] [WMS Vision网站] ❌ 解析登录表单失败
+[2025-06-27 01:44:05] [ERROR] [WMS Vision网站] ❌ 登录失败，跳过后续操作
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🚀 开始执行任务
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🏷️ 域名: 小偷测试网站
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🚀 开始登录流程
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🌐 域名: 小偷测试网站
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 👤 用户名: administrator
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 📄 获取登录页面: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 📄 响应长度: 5395 字节
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-44-44.html
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🔍 开始解析登录页面
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🔍 解析登录表单字段:
+[2025-06-27 01:44:44] [INFO] [小偷测试网站]   - username [text]: administrator
+[2025-06-27 01:44:44] [INFO] [小偷测试网站]   - password []: 
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] ✏️ 设置用户名字段 username: administrator
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] ✏️ 设置密码字段 password
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 📤 提交登录表单到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:44] [INFO] [小偷测试网站] 📤 POST数据: {"username":"administrator","password":"pax2017htgl"}
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📄 响应长度: 1135 字节
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📁 登录响应已保存到: login_response_2025-06-27_01-44-45.html
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 🔍 分析登录结果...
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📊 响应内容长度: 1135 字节
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 💡 根据内容长度判断：可能登录成功
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] ✅ 登录成功！
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 🗑️ 开始执行删除缓存操作
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 🌐 删除接口: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📄 响应长度: 2158 字节
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 📁 删除缓存响应已保存到: delete_cache_response_2025-06-27_01-44-45.html
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] ✅ 删除缓存操作成功！
+[2025-06-27 01:44:45] [INFO] [小偷测试网站] 🎉 任务执行完成！
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 🚀 开始执行任务
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 🏷️ 域名: WMS Vision网站
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 🚀 开始登录流程
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 🌐 域名: WMS Vision网站
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 👤 用户名: administrator
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 📄 获取登录页面: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 🌐 准备发送HTTP请求到: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 📨 HTTP状态码: 404
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 📄 响应长度: 25 字节
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-44-45.html
+[2025-06-27 01:44:45] [INFO] [WMS Vision网站] 🔍 开始解析登录页面
+[2025-06-27 01:44:45] [ERROR] [WMS Vision网站] ❌ 未找到登录表单
+[2025-06-27 01:44:45] [ERROR] [WMS Vision网站] ❌ 解析登录表单失败
+[2025-06-27 01:44:45] [ERROR] [WMS Vision网站] ❌ 登录失败，跳过后续操作
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🚀 开始执行任务
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🏷️ 域名: 小偷测试网站
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🚀 开始登录流程
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🌐 域名: 小偷测试网站
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 👤 用户名: administrator
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 📄 获取登录页面: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 📄 响应长度: 5395 字节
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-54-44.html
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🔍 开始解析登录页面
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🔍 解析登录表单字段:
+[2025-06-27 01:54:44] [INFO] [小偷测试网站]   - username [text]: administrator
+[2025-06-27 01:54:44] [INFO] [小偷测试网站]   - password []: 
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] ✏️ 设置用户名字段 username: administrator
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] ✏️ 设置密码字段 password
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 📤 提交登录表单到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:54:44] [INFO] [小偷测试网站] 📤 POST数据: {"username":"administrator","password":"pax2017htgl"}
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📄 响应长度: 1135 字节
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📁 登录响应已保存到: login_response_2025-06-27_01-54-45.html
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 🔍 分析登录结果...
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📊 响应内容长度: 1135 字节
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 💡 根据内容长度判断：可能登录成功
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] ✅ 登录成功！
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 🗑️ 开始执行删除缓存操作
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 🌐 删除接口: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 🌐 准备发送HTTP请求到: http://www.xiaotou.icu/@admin/efe.php?_s=/huancun/delall.html
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📨 HTTP状态码: 200
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📄 响应长度: 2158 字节
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 📁 删除缓存响应已保存到: delete_cache_response_2025-06-27_01-54-45.html
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] ✅ 删除缓存操作成功！
+[2025-06-27 01:54:45] [INFO] [小偷测试网站] 🎉 任务执行完成！
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 🚀 开始执行任务
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 🏷️ 域名: WMS Vision网站
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 🚀 开始登录流程
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 🌐 域名: WMS Vision网站
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 👤 用户名: administrator
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 📄 获取登录页面: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:54:45] [INFO] [WMS Vision网站] 🌐 准备发送HTTP请求到: http://www.wmsvision.com/@admin/efe.php?_s=/public/login.html
+[2025-06-27 01:54:46] [INFO] [WMS Vision网站] 📨 HTTP状态码: 404
+[2025-06-27 01:54:46] [INFO] [WMS Vision网站] 📄 响应长度: 25 字节
+[2025-06-27 01:54:46] [INFO] [WMS Vision网站] 📁 登录页面响应已保存到: login_page_response_2025-06-27_01-54-46.html
+[2025-06-27 01:54:46] [INFO] [WMS Vision网站] 🔍 开始解析登录页面
+[2025-06-27 01:54:46] [ERROR] [WMS Vision网站] ❌ 未找到登录表单
+[2025-06-27 01:54:46] [ERROR] [WMS Vision网站] ❌ 解析登录表单失败
+[2025-06-27 01:54:46] [ERROR] [WMS Vision网站] ❌ 登录失败，跳过后续操作

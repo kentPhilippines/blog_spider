@@ -1,0 +1,30 @@
+2025-06-27 01:53:38 - Scheduler API Error: 调度器停止超时，请手动检查
+2025-07-03 15:18:39 - Scheduler API Error: 调度器停止超时，请手动检查
+2025-07-03 15:22:44 - Scheduler API Error: 调度器重启失败
+2025-07-09 12:15:35 - Scheduler API Error: 调度器重启失败
+2025-07-09 12:20:02 - Scheduler API Error: 调度器停止超时，请手动检查
+2025-07-09 12:26:21 - Scheduler API Error: 调度器重启失败
+2025-07-09 12:26:21 - Scheduler API Error: 调度器未运行
+[2025-07-09 12:29:41] API Error: PHP错误: Cannot modify header information - headers already sent by (output started at /Users/kent/cursor/blog_spider/diagnose_production.php:7) (在 /Users/kent/cursor/blog_spider/scheduler_api_v2.php:57)
+2025-07-09 12:57:11 - Scheduler API Error: 调度器重启失败
+2025-07-10 15:16:18 - PHP Error: Cannot modify header information - headers already sent by (output started at /Users/kent/cursor/blog_spider/test_production_api.php:9) in /Users/kent/cursor/blog_spider/scheduler_api_production.php:47
+2025-07-10 15:16:18 - PHP Error: Cannot modify header information - headers already sent by (output started at /Users/kent/cursor/blog_spider/test_production_api.php:9) in /Users/kent/cursor/blog_spider/scheduler_api_production.php:48
+2025-07-10 15:16:18 - PHP Error: Cannot modify header information - headers already sent by (output started at /Users/kent/cursor/blog_spider/test_production_api.php:9) in /Users/kent/cursor/blog_spider/scheduler_api_production.php:49
+2025-07-10 15:16:18 - PHP Error: Cannot modify header information - headers already sent by (output started at /Users/kent/cursor/blog_spider/test_production_api.php:9) in /Users/kent/cursor/blog_spider/scheduler_api_production.php:50
+2025-07-10 15:23:34 - Scheduler API Error: 调度器重启失败：启动阶段失败
+2025-07-10 15:23:53 - Scheduler API Error: 调度器未运行
+2025-07-10 15:23:55 - Scheduler API Error: 调度器未运行
+2025-07-10 15:24:17 - Scheduler API Error: 调度器停止超时，请手动检查
+2025-07-10 15:38:35 - Stopping scheduler, PID: 5553
+2025-07-10 15:38:43 - Scheduler stop timeout after 8s
+2025-07-10 15:38:43 - Starting scheduler with command: cd "/Users/kent/cursor/blog_spider" && nohup "/opt/homebrew/Cellar/php/8.4.4/bin/php" "php_scheduler.php" start > /dev/null 2>&1 &
+2025-07-10 15:38:46 - 调度器重启失败：启动阶段失败
+2025-07-10 15:38:46 - Scheduler API Exception: {"message":"\u8c03\u5ea6\u5668\u91cd\u542f\u5931\u8d25\uff1a\u542f\u52a8\u9636\u6bb5\u5931\u8d25","file":"\/Users\/kent\/cursor\/blog_spider\/scheduler_api_production.php","line":318,"action":"restart","php_version":"8.4.4","os":"Darwin"}
+2025-07-10 15:49:05 - Scheduler was not running
+2025-07-10 15:49:05 - Starting scheduler with command: cd "/Users/kent/cursor/blog_spider" && nohup "/opt/homebrew/Cellar/php/8.4.4/bin/php" "php_scheduler.php" start > /dev/null 2>&1 &
+2025-07-10 15:50:46 - Stopping scheduler, PID: 6137
+2025-07-10 15:50:55 - Scheduler stop timeout after 8s
+2025-07-10 15:50:55 - Starting scheduler with command: cd "/Users/kent/cursor/blog_spider" && nohup "/opt/homebrew/Cellar/php/8.4.4/bin/php" "php_scheduler.php" start > /dev/null 2>&1 &
+2025-07-10 15:50:58 - 调度器重启失败：启动阶段失败
+2025-07-10 15:50:58 - Scheduler API Exception: {"message":"\u8c03\u5ea6\u5668\u91cd\u542f\u5931\u8d25\uff1a\u542f\u52a8\u9636\u6bb5\u5931\u8d25","file":"\/Users\/kent\/cursor\/blog_spider\/scheduler_api_production.php","line":318,"action":"restart","php_version":"8.4.4","os":"Darwin"}
+2025-07-10 15:51:29 - Attempting to start scheduler with command: cd "/Users/kent/cursor/blog_spider" && nohup "/opt/homebrew/Cellar/php/8.4.4/bin/php" "php_scheduler.php" start > /dev/null 2>&1 &
